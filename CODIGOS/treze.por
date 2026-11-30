@@ -11,7 +11,7 @@ programa {
      se (a[x]>media){
      note = note + 1
      }senao{
-     note = note + 0}
+     note = note + 0} 
      }
      escreva("a media dos alunos e: ",media, "\n")
       escreva("a quantidade de alunos acima da media é:",note)
